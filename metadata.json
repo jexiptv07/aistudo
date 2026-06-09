@@ -1,0 +1,6 @@
+{
+  "name": "StreamPlay",
+  "description": "Aplicación de streaming completa y moderna para películas, series de televisión y canales en vivo (IPTV), optimizada para móviles y Android TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

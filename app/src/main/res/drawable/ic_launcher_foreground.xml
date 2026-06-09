@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated cinematic hex shield frame -->
+    <path
+        android:fillColor="#16161C"
+        android:strokeColor="#E50914"
+        android:strokeWidth="2.5"
+        android:pathData="M54,12 L84,30 L84,68 L54,92 L24,68 L24,30 Z" />
+
+    <!-- Sleek inner design accent -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M54,20 L78,34 L78,64 L54,82 L30,64 L30,34 Z"
+        android:fillAlpha="0.15" />
+
+    <!-- Pure glowing triangle play sign in the dead center -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M44,38 L72,54 L44,70 Z" />
+</vector>
